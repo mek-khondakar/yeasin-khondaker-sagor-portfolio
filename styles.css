@@ -169,3 +169,30 @@ html[data-theme=dark] .footer{background:#071923}
   .footer .wrap{grid-template-columns:minmax(0,1fr) auto}
   .footer .developer-credit{grid-row:2;grid-column:1/-1;padding-top:14px;border-top:1px solid #42606e;margin-top:2px}
 }
+
+
+/* CV details — preserve the existing palette and card structure. */
+.cv-card .career-detail{flex:1;min-width:0}
+.cv-timeline{position:relative;display:grid;gap:0;margin-top:20px}
+.cv-entry{position:relative;padding:0 0 24px 20px;border-left:1px solid var(--line);overflow-wrap:anywhere}
+.cv-entry::before{content:"";position:absolute;left:-5px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--gold)}
+.cv-entry:last-child{padding-bottom:0}
+.cv-entry h3{font-size:clamp(1.15rem,2vw,1.42rem);margin-bottom:8px}
+.cv-entry .institution{margin:0;color:var(--muted);font-size:.95rem}
+.cv-entry .date-line{margin-bottom:10px;flex-wrap:wrap}
+.cv-entry .position{font-size:.96rem}
+.duty-list{padding-left:18px;margin:12px 0 0;color:var(--muted);font-size:.94rem}
+.duty-list li+li{margin-top:6px}
+.cv-panel{align-items:start}
+.cv-skill-list{display:flex;flex-wrap:wrap;gap:9px;margin:0;padding:0;list-style:none}
+.cv-skill-list li{border:1px solid var(--line);background:var(--paper);padding:8px 12px;font-size:.94rem;font-weight:600;max-width:100%;overflow-wrap:anywhere}
+.cv-languages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.cv-languages li{white-space:normal;min-width:0;display:flex;flex-direction:column;gap:4px;padding:9px 12px;line-height:1.4}
+.cv-languages li span{margin:0;font-size:.83rem;overflow-wrap:anywhere}
+.cv-languages li strong{font-weight:600;overflow-wrap:anywhere}
+.cv-languages li:last-child{grid-column:span 2}
+.hero h1{font-size:clamp(3.25rem,6.25vw,6.5rem);overflow-wrap:anywhere}
+html[lang=bn] .hero h1{font-size:clamp(2.85rem,6vw,5.6rem)}
+@media(max-width:900px){.cv-card .career-detail{flex:1}.cv-panel{gap:17px}}
+@media(max-width:760px){.hero h1{font-size:clamp(3.1rem,10vw,5.1rem)}html[lang=bn] .hero h1{font-size:clamp(2.6rem,9.5vw,4rem)}}
+@media(max-width:420px){.hero h1{font-size:clamp(2.5rem,10.4vw,3.5rem)}.cv-entry{padding-left:14px}.cv-languages{grid-template-columns:1fr}.cv-languages li:last-child{grid-column:auto}}

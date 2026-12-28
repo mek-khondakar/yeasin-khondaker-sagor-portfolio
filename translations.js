@@ -65,29 +65,29 @@ const TRANSLATIONS = {
     "bn": "কিনশাসা, ডিআর কঙ্গোতে বসবাসরত"
   },
   "first_name": {
+    "en": "Mohammed",
+    "fr": "Mohammed",
+    "bn": "মোহাম্মদ"
+  },
+  "middle_name": {
     "en": "Yeasin",
     "fr": "Yeasin",
     "bn": "ইয়াসিন"
   },
-  "middle_name": {
-    "en": "Khondaker",
-    "fr": "Khondaker",
-    "bn": "খন্দকার"
-  },
   "last_name": {
-    "en": "Sagor.",
-    "fr": "Sagor.",
-    "bn": "সাগর।"
+    "en": "Khondaker.",
+    "fr": "Khondaker.",
+    "bn": "খন্দকার।"
   },
   "role": {
-    "en": "Sales & Marketing Professional",
-    "fr": "Professionnel de la vente et du marketing",
-    "bn": "সেলস ও মার্কেটিং পেশাজীবী"
+    "en": "Shop Manager · Pharmaceutical Professional",
+    "fr": "Responsable de magasin · Secteur pharmaceutique",
+    "bn": "শপ ম্যানেজার · ফার্মাসিউটিক্যাল পেশাজীবী"
   },
   "intro": {
-    "en": "Working in the pharmaceutical sector since 2019, with a multilingual background and a passion for photography.",
-    "fr": "Actif dans le secteur pharmaceutique depuis 2019, avec un parcours multilingue et une passion pour la photographie.",
-    "bn": "২০১৯ সাল থেকে ঔষধ শিল্পে কাজ করছি। একাধিক ভাষার অভিজ্ঞতা ও ফটোগ্রাফির প্রতি বিশেষ আগ্রহ রয়েছে।"
+    "en": "Over 6 years of experience in pharmaceutical sales, marketing and retail management, with expertise in team leadership, business development and inventory control.",
+    "fr": "Plus de 6 ans d’expérience en vente, marketing et gestion de commerce pharmaceutique, avec une expertise en direction d’équipe, développement commercial et gestion des stocks.",
+    "bn": "ঔষধ বিক্রয়, মার্কেটিং ও খুচরা ব্যবসা ব্যবস্থাপনায় ৬ বছরের বেশি অভিজ্ঞতা। দল পরিচালনা, ব্যবসা উন্নয়ন ও মজুত নিয়ন্ত্রণে দক্ষ।"
   },
   "get_in_touch": {
     "en": "Get in touch",
@@ -130,14 +130,14 @@ const TRANSLATIONS = {
     "bn": "হালকা বাদামি সোফায় বসা ইয়াসিন খন্দকার সাগরের ছবি"
   },
   "full_name": {
-    "en": "Yeasin Khondaker Sagor",
-    "fr": "Yeasin Khondaker Sagor",
-    "bn": "ইয়াসিন খন্দকার সাগর"
+    "en": "Mohammed Yeasin Khondaker",
+    "fr": "Mohammed Yeasin Khondaker",
+    "bn": "মোহাম্মদ ইয়াসিন খন্দকার"
   },
   "photo_role": {
-    "en": "Sales & Marketing · Ruhee Pharma",
-    "fr": "Vente et marketing · Ruhee Pharma",
-    "bn": "সেলস ও মার্কেটিং · রুহি ফার্মা"
+    "en": "Shop Manager · Ruhee Pharma",
+    "fr": "Responsable de magasin · Ruhee Pharma",
+    "bn": "শপ ম্যানেজার · রুহি ফার্মা"
   },
   "highlights": {
     "en": "Profile highlights",
@@ -150,9 +150,9 @@ const TRANSLATIONS = {
     "bn": "৭+ বছর"
   },
   "sales_experience": {
-    "en": "In sales & marketing",
-    "fr": "En vente et marketing",
-    "bn": "সেলস ও মার্কেটিংয়ে"
+    "en": "Pharmaceutical sector experience",
+    "fr": "Expérience dans le secteur pharmaceutique",
+    "bn": "ঔষধ শিল্পে অভিজ্ঞতা"
   },
   "start_year": {
     "en": "2019",
@@ -205,14 +205,14 @@ const TRANSLATIONS = {
     "bn": "কঙ্গোর হৃদয়ে।"
   },
   "about_intro": {
-    "en": "I'm Yeasin Khondaker Sagor, originally from Feni, Bangladesh, and currently based in Kinshasa, Democratic Republic of the Congo.",
-    "fr": "Je suis Yeasin Khondaker Sagor, originaire de Feni, au Bangladesh, et je réside actuellement à Kinshasa, en République démocratique du Congo.",
-    "bn": "আমি ইয়াসিন খন্দকার সাগর। আমার বাড়ি বাংলাদেশের ফেনীতে। বর্তমানে গণতান্ত্রিক কঙ্গো প্রজাতন্ত্রের কিনশাসায় বসবাস করছি।"
+    "en": "I'm Mohammed Yeasin Khondaker, also known as Sagor. I'm originally from Feni, Bangladesh, and currently based in Kinshasa, Democratic Republic of the Congo.",
+    "fr": "Je suis Mohammed Yeasin Khondaker, également connu sous le nom de Sagor. Je suis originaire de Feni, au Bangladesh, et je réside à Kinshasa, en République démocratique du Congo.",
+    "bn": "আমি মোহাম্মদ ইয়াসিন খন্দকার, সাগর নামেও পরিচিত। আমার বাড়ি বাংলাদেশের ফেনীতে। বর্তমানে গণতান্ত্রিক কঙ্গো প্রজাতন্ত্রের কিনশাসায় বসবাস করছি।"
   },
   "about_detail": {
-    "en": "I have been working in sales and marketing at Ruhee Pharma since August 2019. Beyond my professional life, photography is a personal interest and a way to appreciate everyday moments.",
-    "fr": "Depuis août 2019, je travaille dans la vente et le marketing chez Ruhee Pharma. En dehors de ma vie professionnelle, la photographie est une passion qui me permet de saisir les moments du quotidien.",
-    "bn": "২০১৯ সালের আগস্ট থেকে রুহি ফার্মায় সেলস ও মার্কেটিংয়ে কাজ করছি। পেশাগত জীবনের বাইরে ফটোগ্রাফি আমার ব্যক্তিগত আগ্রহ, যা প্রতিদিনের সুন্দর মুহূর্তগুলো ধরে রাখতে সাহায্য করে।"
+    "en": "I began my career in sales and marketing at Ruhee Pharma in 2019 and advanced to shop manager in 2023. I oversee daily shop operations, lead teams, support business growth and manage inventory, purchasing and finances.",
+    "fr": "J’ai commencé ma carrière dans la vente et le marketing chez Ruhee Pharma en 2019, puis suis devenu responsable de magasin en 2023. Je supervise les activités quotidiennes, dirige les équipes, soutiens le développement commercial et gère les stocks, les achats et les finances.",
+    "bn": "২০১৯ সালে রুহি ফার্মায় সেলস ও মার্কেটিংয়ে কর্মজীবন শুরু করি এবং ২০২৩ সালে শপ ম্যানেজার পদে উন্নীত হই। দৈনন্দিন কার্যক্রম, দল পরিচালনা, ব্যবসা উন্নয়ন, মজুত, ক্রয় ও অর্থ ব্যবস্থাপনার দায়িত্ব পালন করি।"
   },
   "hometown": {
     "en": "Hometown",
@@ -295,8 +295,8 @@ const TRANSLATIONS = {
     "bn": "শিক্ষা"
   },
   "college": {
-    "en": "Chagolnaya Govt. College",
-    "fr": "Chagolnaya Govt. College",
+    "en": "Chhagalnaiya Government College",
+    "fr": "Chhagalnaiya Government College",
     "bn": "ছাগলনাইয়া সরকারি কলেজ"
   },
   "class_year": {
@@ -455,14 +455,14 @@ const TRANSLATIONS = {
     "bn": "ছবি বন্ধ করুন"
   },
   "page_title": {
-    "en": "Yeasin Khondaker Sagor — Sales & Marketing",
-    "fr": "Yeasin Khondaker Sagor — Vente et marketing",
-    "bn": "ইয়াসিন খন্দকার সাগর — সেলস ও মার্কেটিং"
+    "en": "Mohammed Yeasin Khondaker (Sagor) — Shop Manager",
+    "fr": "Mohammed Yeasin Khondaker (Sagor) — Responsable de magasin",
+    "bn": "মোহাম্মদ ইয়াসিন খন্দকার (সাগর) — শপ ম্যানেজার"
   },
   "page_description": {
-    "en": "Meet Yeasin Khondaker Sagor, a sales and marketing professional with Ruhee Pharma, based in Kinshasa, DR Congo.",
-    "fr": "Découvrez Yeasin Khondaker Sagor, professionnel de la vente et du marketing chez Ruhee Pharma, basé à Kinshasa, RD Congo.",
-    "bn": "কিনশাসা, ডিআর কঙ্গোতে রুহি ফার্মার সেলস ও মার্কেটিং পেশাজীবী ইয়াসিন খন্দকার সাগরের পরিচিতি।"
+    "en": "Mohammed Yeasin Khondaker (Sagor), shop manager at Ruhee Pharma in Kinshasa, DR Congo. Explore his pharmaceutical experience, education and skills.",
+    "fr": "Mohammed Yeasin Khondaker (Sagor), responsable de magasin chez Ruhee Pharma à Kinshasa, RD Congo. Découvrez son expérience pharmaceutique, sa formation et ses compétences.",
+    "bn": "কিনশাসা, ডিআর কঙ্গোর রুহি ফার্মার শপ ম্যানেজার মোহাম্মদ ইয়াসিন খন্দকার (সাগর)। তাঁর ঔষধ শিল্পের অভিজ্ঞতা, শিক্ষা ও দক্ষতা জানুন।"
   },
   "developer_label": {
     "en": "Developer:",
@@ -473,5 +473,235 @@ const TRANSLATIONS = {
     "en": "Emran Khondakar",
     "fr": "Emran Khondakar",
     "bn": "ইমরান খন্দাকার"
+  },
+  "experience_years": {
+    "en": "6+ years",
+    "fr": "6+ ans",
+    "bn": "৬+ বছর"
+  },
+  "nationality": {
+    "en": "Nationality",
+    "fr": "Nationalité",
+    "bn": "জাতীয়তা"
+  },
+  "bangladeshi": {
+    "en": "Bangladeshi",
+    "fr": "Bangladaise",
+    "bn": "বাংলাদেশি"
+  },
+  "current_role": {
+    "en": "Current role",
+    "fr": "Poste actuel",
+    "bn": "বর্তমান পদ"
+  },
+  "shop_manager": {
+    "en": "Shop Manager",
+    "fr": "Responsable de magasin",
+    "bn": "শপ ম্যানেজার"
+  },
+  "manager_dates": {
+    "en": "2023 – Present",
+    "fr": "2023 – aujourd’hui",
+    "bn": "২০২৩ – বর্তমান"
+  },
+  "sales_dates": {
+    "en": "2019 – 2023",
+    "fr": "2019 – 2023",
+    "bn": "২০১৯ – ২০২৩"
+  },
+  "manager_duty1": {
+    "en": "Lead the team and manage daily shop operations.",
+    "fr": "Diriger l’équipe et gérer les activités quotidiennes du magasin.",
+    "bn": "দল পরিচালনা ও দোকানের দৈনন্দিন কার্যক্রম ব্যবস্থাপনা।"
+  },
+  "manager_duty2": {
+    "en": "Oversee inventory, purchasing and finances.",
+    "fr": "Superviser les stocks, les achats et les finances.",
+    "bn": "মজুত, ক্রয় ও অর্থ ব্যবস্থাপনা তদারকি।"
+  },
+  "manager_duty3": {
+    "en": "Monitor sales and manage customer relationships.",
+    "fr": "Suivre les ventes et gérer les relations avec la clientèle.",
+    "bn": "বিক্রয় পর্যবেক্ষণ ও গ্রাহক সম্পর্ক পরিচালনা।"
+  },
+  "sales_duty1": {
+    "en": "Promoted pharmaceutical products and supported sales.",
+    "fr": "A assuré la promotion des produits pharmaceutiques et soutenu les ventes.",
+    "bn": "ঔষধজাত পণ্যের প্রচার ও বিক্রয়ে সহায়তা।"
+  },
+  "sales_duty2": {
+    "en": "Attracted new customers and developed business opportunities.",
+    "fr": "A attiré de nouveaux clients et développé des opportunités commerciales.",
+    "bn": "নতুন গ্রাহক আকৃষ্ট করা ও ব্যবসার সুযোগ তৈরি।"
+  },
+  "sales_duty3": {
+    "en": "Expanded market coverage and maintained client relationships.",
+    "fr": "A élargi la couverture du marché et entretenu les relations clients.",
+    "bn": "বাজার সম্প্রসারণ ও গ্রাহকদের সঙ্গে সম্পর্ক বজায় রাখা।"
+  },
+  "employer_location": {
+    "en": "Ruhee Pharma · Kinshasa",
+    "fr": "Ruhee Pharma · Kinshasa",
+    "bn": "রুহি ফার্মা · কিনশাসা"
+  },
+  "bbs": {
+    "en": "Bachelor of Business Studies",
+    "fr": "Licence en études commerciales (BBS)",
+    "bn": "ব্যবসায় শিক্ষা স্নাতক (বিবিএস)"
+  },
+  "bbs_dates": {
+    "en": "BBS · Degree Pass · 2019",
+    "fr": "BBS · Degree Pass · 2019",
+    "bn": "বিবিএস · ডিগ্রি পাস · ২০১৯"
+  },
+  "national_university": {
+    "en": "National University, Bangladesh",
+    "fr": "Université nationale du Bangladesh",
+    "bn": "জাতীয় বিশ্ববিদ্যালয়, বাংলাদেশ"
+  },
+  "hsc": {
+    "en": "Higher Secondary Certificate",
+    "fr": "Certificat d’études secondaires supérieures (HSC)",
+    "bn": "উচ্চ মাধ্যমিক সার্টিফিকেট (এইচএসসি)"
+  },
+  "hsc_dates": {
+    "en": "HSC · 2015",
+    "fr": "HSC · 2015",
+    "bn": "এইচএসসি · ২০১৫"
+  },
+  "hsc_college": {
+    "en": "Al-Haj Abdul Hoque Chowdhury Degree College",
+    "fr": "Al-Haj Abdul Hoque Chowdhury Degree College",
+    "bn": "আল-হাজ আবদুল হক চৌধুরী ডিগ্রি কলেজ"
+  },
+  "ssc": {
+    "en": "Secondary School Certificate",
+    "fr": "Certificat d’études secondaires (SSC)",
+    "bn": "মাধ্যমিক স্কুল সার্টিফিকেট (এসএসসি)"
+  },
+  "ssc_dates": {
+    "en": "SSC · 2013",
+    "fr": "SSC · 2013",
+    "bn": "এসএসসি · ২০১৩"
+  },
+  "ssc_school": {
+    "en": "Bokshi Shah High School",
+    "fr": "Bokshi Shah High School",
+    "bn": "বক্সী শাহ হাই স্কুল"
+  },
+  "skills": {
+    "en": "Professional skills",
+    "fr": "Compétences professionnelles",
+    "bn": "পেশাগত দক্ষতা"
+  },
+  "skill_pharmacy": {
+    "en": "Pharmacy Express",
+    "fr": "Pharmacy Express",
+    "bn": "ফার্মেসি এক্সপ্রেস"
+  },
+  "skill_ms": {
+    "en": "MS Office",
+    "fr": "MS Office",
+    "bn": "এমএস অফিস"
+  },
+  "skill_inventory": {
+    "en": "Inventory management",
+    "fr": "Gestion des stocks",
+    "bn": "মজুত ব্যবস্থাপনা"
+  },
+  "skill_accounting": {
+    "en": "Accounting",
+    "fr": "Comptabilité",
+    "bn": "হিসাবরক্ষণ"
+  },
+  "skill_pos": {
+    "en": "POS systems",
+    "fr": "Systèmes de point de vente (POS)",
+    "bn": "পিওএস সিস্টেম"
+  },
+  "skill_ai": {
+    "en": "AI tools",
+    "fr": "Outils d’IA",
+    "bn": "এআই টুলস"
+  },
+  "skill_leadership": {
+    "en": "Team leadership",
+    "fr": "Direction d’équipe",
+    "bn": "দল পরিচালনা"
+  },
+  "skill_business": {
+    "en": "Business development",
+    "fr": "Développement commercial",
+    "bn": "ব্যবসা উন্নয়ন"
+  },
+  "skill_sales": {
+    "en": "Sales & marketing",
+    "fr": "Vente et marketing",
+    "bn": "সেলস ও মার্কেটিং"
+  },
+  "language_bengali": {
+    "en": "Bengali",
+    "fr": "Bengali",
+    "bn": "বাংলা"
+  },
+  "language_english": {
+    "en": "English",
+    "fr": "Anglais",
+    "bn": "ইংরেজি"
+  },
+  "language_hindi": {
+    "en": "Hindi",
+    "fr": "Hindi",
+    "bn": "হিন্দি"
+  },
+  "language_lingala": {
+    "en": "Lingala",
+    "fr": "Lingala",
+    "bn": "লিঙ্গালা"
+  },
+  "language_french": {
+    "en": "French",
+    "fr": "Français",
+    "bn": "ফরাসি"
+  },
+  "level_native": {
+    "en": "Native",
+    "fr": "Langue maternelle",
+    "bn": "মাতৃভাষা"
+  },
+  "level_conversational": {
+    "en": "Conversational",
+    "fr": "Conversationnel",
+    "bn": "কথোপকথনে সক্ষম"
+  },
+  "level_fluent": {
+    "en": "Fluent",
+    "fr": "Courant",
+    "bn": "সাবলীল"
+  },
+  "level_basic": {
+    "en": "Basic comprehension",
+    "fr": "Compréhension de base",
+    "bn": "প্রাথমিক অনুধাবন"
+  },
+  "hobbies": {
+    "en": "Hobbies & interests",
+    "fr": "Loisirs et centres d’intérêt",
+    "bn": "শখ ও আগ্রহ"
+  },
+  "cricket": {
+    "en": "Cricket",
+    "fr": "Cricket",
+    "bn": "ক্রিকেট"
+  },
+  "traveling": {
+    "en": "Traveling",
+    "fr": "Voyages",
+    "bn": "ভ্রমণ"
+  },
+  "email": {
+    "en": "Email",
+    "fr": "E-mail",
+    "bn": "ইমেইল"
   }
 };
