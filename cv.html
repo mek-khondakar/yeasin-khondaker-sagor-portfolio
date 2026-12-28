@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#112b3c">
+<title>CV Preview — Mohammed Yeasin Khondaker</title>
+<script>try{const saved=localStorage.getItem('sagor-theme');document.documentElement.dataset.theme=saved==='dark'||saved==='light'?saved:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){document.documentElement.dataset.theme='light'}</script>
+<link rel="stylesheet" href="styles.css?v=3.1">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+.cv-toolbar{position:sticky;top:0;z-index:10;background:var(--header-glass);border-bottom:1px solid var(--line);backdrop-filter:blur(20px) saturate(135%);-webkit-backdrop-filter:blur(20px) saturate(135%)}
+.cv-toolbar-inner{width:min(940px,calc(100% - 32px));margin:auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 0}
+.cv-toolbar .button{white-space:nowrap;min-height:44px;padding:7px 10px 7px 14px;gap:8px}.cv-toolbar .action-orb{width:28px;height:28px}.cv-toolbar .icon{width:18px;height:18px}
+.cv-view{width:min(850px,calc(100% - 28px));margin:clamp(18px,4vw,40px) auto 36px}.cv-view h1{font-size:clamp(1.65rem,4vw,2.5rem);text-align:center;margin-bottom:20px;letter-spacing:-.035em}.cv-paper{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;box-shadow:var(--shadow)}.cv-paper img{width:100%;height:auto;display:block}
+@media(max-width:360px){.cv-toolbar-inner{width:calc(100% - 20px);gap:6px}.cv-toolbar .button{font-size:.8rem;padding:6px 8px;gap:6px}.cv-toolbar .action-orb{width:24px;height:24px}.cv-view{width:calc(100% - 16px)}}
+@media print{.cv-toolbar,.cv-view h1{display:none}.cv-view{width:100%;margin:0}.cv-paper{border:0;box-shadow:none;border-radius:0}}
+</style>
+</head>
+<body>
+<header class="cv-toolbar" aria-label="CV controls">
+  <div class="cv-toolbar-inner">
+    <a class="button secondary glass-action" href="index.html#home"><span class="action-orb" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 5-7 7 7 7M5 12h14"/></svg></span>Back to portfolio</a>
+    <a class="button primary glass-action" href="assets/Mohammed-Yeasin-Khondaker-CV.pdf" download="Mohammed-Yeasin-Khondaker-CV.pdf">Download CV <span class="action-orb" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg></span></a>
+  </div>
+</header>
+<main class="cv-view">
+  <h1>CV Preview</h1>
+  <div class="cv-paper"><img src="assets/cv-preview.webp" alt="Curriculum vitae of Mohammed Yeasin Khondaker, including contact information, education, professional experience, skills, languages and hobbies." width="1086" height="1536" fetchpriority="high"></div>
+</main>
+</body>
+</html>
