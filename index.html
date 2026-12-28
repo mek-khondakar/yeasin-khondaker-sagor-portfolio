@@ -7,7 +7,7 @@
 <meta name="description" content="Mohammed Yeasin Khondaker (Sagor), shop manager at Ruhee Pharma in Kinshasa, DR Congo. Explore his pharmaceutical experience, education and skills.">
 <title>Mohammed Yeasin Khondaker (Sagor) — Shop Manager</title>
 <script>try{const saved=localStorage.getItem('sagor-theme');document.documentElement.dataset.theme=saved==='dark'||saved==='light'?saved:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){document.documentElement.dataset.theme='light'}</script>
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -25,151 +25,146 @@
 <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 15.2A9 9 0 0 1 8.8 3.2a9.2 9.2 0 1 0 12 12Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
 <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5m0-14.2-1.5 1.5M6.4 17.6l-1.5 1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
 </svg>
-<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
-<header class="header">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header" id="site-header">
   <div class="nav-wrap">
-    <a class="brand" href="#home" aria-label="Yeasin Khondaker Sagor, home" data-i18n-aria-label="home_aria"><span class="monogram">YS</span><span>Yeasin<span class="brand-last"> Sagor.</span></span></a>
-    <nav id="navigation" aria-label="Main navigation" data-i18n-aria-label="nav_aria">
-      <a href="#about" data-i18n="about_nav">About</a><a href="#career" data-i18n="career_nav">Career</a><a href="#gallery" data-i18n="gallery_nav">Gallery</a><a class="nav-contact" href="#contact" data-i18n="contact">Contact</a>
+    <a class="brand" href="#home" aria-label="Yeasin Khondaker Sagor, home"><span class="monogram">YS</span><span>Yeasin<span class="brand-last"> Sagor.</span></span></a>
+    <nav id="navigation" class="nav-viewport" aria-label="Main navigation">
+      <div class="nav-track">
+        <span class="nav-indicator" aria-hidden="true"></span>
+        <a class="nav-link active-link" href="#home" aria-current="location">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#career">Experience</a>
+        <a class="nav-link" href="#education">Education</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#gallery">Gallery</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
     </nav>
-    <div class="header-actions">
-      <div class="language-control"><svg class="icon" aria-hidden="true"><use href="#globe"/></svg><select id="language-switch" aria-label="Website language" data-i18n-aria-label="language_switch"><option value="en" lang="en">English</option><option value="fr" lang="fr">Français</option><option value="bn" lang="bn">বাংলা</option></select><span class="select-chevron" aria-hidden="true"></span></div>
-      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode" aria-pressed="false"><svg class="icon" aria-hidden="true"><use id="theme-symbol" href="#moon"/></svg></button>
-      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation"><span></span><span></span><span></span></button>
-    </div>
+    <button id="theme-toggle" class="theme-toggle" type="button" role="switch" aria-label="Dark mode" aria-checked="false" title="Switch to dark mode">
+      <span class="theme-label theme-label-dark" aria-hidden="true">Dark</span>
+      <span class="theme-label theme-label-light" aria-hidden="true">Light</span>
+      <span class="theme-thumb" aria-hidden="true"><span class="theme-orb">
+        <svg class="icon theme-moon"><use href="#moon"/></svg><svg class="icon theme-sun"><use href="#sun"/></svg>
+      </span></span>
+    </button>
   </div>
 </header>
 <main id="main">
 <section class="hero" id="home">
 <div class="hero-inner wrap">
-  <div class="hero-copy">
-    <p class="eyebrow"><svg class="icon"><use href="#location"/></svg> <span data-i18n="hero_location">Based in Kinshasa, DR Congo</span></p>
-    <h1><span data-i18n="first_name">Mohammed</span><br><span data-i18n="middle_name">Yeasin</span><br><span class="last-name" data-i18n="last_name">Khondaker.</span></h1>
-    <div class="role" data-i18n="role">Shop Manager · Pharmaceutical Professional</div>
-    <p class="intro" data-i18n="intro">Over 6 years of experience in pharmaceutical sales, marketing and retail management, with expertise in team leadership, business development and inventory control.</p>
-    <div class="hero-actions">
-      <a class="button primary" href="#contact" data-i18n="get_in_touch">Get in touch</a>
-      <a class="button secondary" href="#career" data-i18n="view_experience">View experience</a>
-    </div>
-    <div class="hero-social" aria-label="Social profiles" data-i18n-aria-label="social_profiles">
-      <a class="social-icon" href="https://www.facebook.com/share/1AczmeeGes/" target="_blank" rel="noopener noreferrer" aria-label="Facebook profile" data-i18n-aria-label="facebook_profile"><svg class="icon"><use href="#facebook"/></svg></a>
-      <a class="social-icon" href="https://www.instagram.com/sagorkhan_official?gwpx=bmt1OTQwZ2FucHZi" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile" data-i18n-aria-label="instagram_profile"><svg class="icon"><use href="#instagram"/></svg></a>
-      <a class="social-icon whatsapp-social" href="https://wa.me/243902845534" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" data-i18n-aria-label="whatsapp_aria"><svg class="icon" aria-hidden="true"><use href="#whatsapp"/></svg></a>
-      <span data-i18n="connect_social">Connect with me</span>
-    </div>
-  </div>
   <div class="hero-visual">
-    <img src="assets/portrait.webp" alt="Portrait of Yeasin Khondaker Sagor sitting on a tan sofa" data-i18n-alt="hero_alt" width="1332" height="1536" fetchpriority="high">
-    <div class="image-caption"><strong data-i18n="full_name">Mohammed Yeasin Khondaker</strong><span data-i18n="photo_role">Shop Manager · Ruhee Pharma</span></div>
+    <img src="assets/portrait.webp" alt="Portrait of Yeasin Khondaker Sagor sitting on a tan sofa" width="1332" height="1536" fetchpriority="high">
   </div>
+  <div class="hero-copy">
+    <p class="eyebrow"><svg class="icon"><use href="#location"/></svg> <span>Based in Kinshasa, DR Congo</span></p>
+    <h1><span>Mohammed Yeasin</span><span class="last-name">Khondaker.</span></h1>
+    <div class="role">Shop Manager · Pharmaceutical Professional</div>
+    <p class="intro">Over 6 years of experience in pharmaceutical sales, marketing and retail management, with expertise in team leadership, business development and inventory control.</p>
+    <div class="hero-actions">
+      <a class="button primary glass-action" href="#contact">Get in touch <span class="action-orb" aria-hidden="true">↗</span></a>
+      <a class="button secondary glass-action" href="#career">View experience <span class="action-orb" aria-hidden="true">↓</span></a>
+    </div>
+    <div class="hero-social" aria-label="Social profiles">
+      <a class="social-icon" href="https://www.facebook.com/share/1AczmeeGes/" target="_blank" rel="noopener noreferrer" aria-label="Facebook profile"><svg class="icon"><use href="#facebook"/></svg></a>
+      <a class="social-icon" href="https://www.instagram.com/sagorkhan_official?gwpx=bmt1OTQwZ2FucHZi" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile"><svg class="icon"><use href="#instagram"/></svg></a>
+      <a class="social-icon whatsapp-social" href="https://wa.me/243902845534" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><svg class="icon" aria-hidden="true"><use href="#whatsapp"/></svg></a>
+      <span>Connect with me</span>
+    </div>
+  </div>
+
 </div>
 </section>
-<section class="summary-bar" aria-label="Profile highlights" data-i18n-aria-label="highlights">
+<div class="summary-bar" role="region" aria-label="Profile highlights">
   <div class="wrap summary-grid">
-    <div><span class="summary-value" data-i18n="experience_years">6+ years</span><span data-i18n="sales_experience">Pharmaceutical sector experience</span></div>
-    <div><span class="summary-value" data-i18n="start_year">2019</span><span data-i18n="career_started">Career started</span></div>
-    <div><span class="summary-value" data-i18n="five_languages">5 languages</span><span data-i18n="multilingual">Multilingual background</span></div>
-    <div><span class="summary-value" data-i18n="kinshasa">Kinshasa</span><span data-i18n="current_location">Current location</span></div>
+    <div><span class="summary-value">6+ years</span><span>Pharmaceutical sector experience</span></div>
+    <div><span class="summary-value">2019</span><span>Career started</span></div>
+    <div><span class="summary-value">5 languages</span><span>Multilingual background</span></div>
+    <div><span class="summary-value">Kinshasa</span><span>Current location</span></div>
   </div>
-</section>
-<section id="about" class="section wrap about-grid">
-  <div class="about-photo"><img src="assets/outdoor.webp" alt="Yeasin outdoors wearing a navy shirt" data-i18n-alt="about_alt" width="865" height="1536" loading="lazy"></div>
+</div>
+<section id="about" class="section"><div class="wrap">
   <div class="about-copy">
-    <p class="section-label" data-i18n="about_me">About me</p>
-    <h2><span data-i18n="from_bangladesh">From Bangladesh</span><br><span data-i18n="to_congo">to the heart of Congo.</span></h2>
-    <p class="large-copy" data-i18n="about_intro">I'm Mohammed Yeasin Khondaker, also known as Sagor. I'm originally from Feni, Bangladesh, and currently based in Kinshasa, Democratic Republic of the Congo.</p>
-    <p data-i18n="about_detail">I began my career in sales and marketing at Ruhee Pharma in 2019 and advanced to shop manager in 2023. I oversee daily shop operations, lead teams, support business growth and manage inventory, purchasing and finances.</p>
-    <dl class="facts"><div><dt data-i18n="hometown">Hometown</dt><dd data-i18n="feni">Feni, Bangladesh</dd></div><div><dt data-i18n="current_base">Current base</dt><dd data-i18n="location">Kinshasa, DR Congo</dd></div><div><dt data-i18n="industry">Industry</dt><dd data-i18n="pharma">Pharmaceuticals</dd></div><div><dt data-i18n="nationality">Nationality</dt><dd data-i18n="bangladeshi">Bangladeshi</dd></div><div><dt data-i18n="current_role">Current role</dt><dd data-i18n="shop_manager">Shop Manager</dd></div></dl>
-  </div>
+    <p class="section-label">About me</p>
+    <h2>From Bangladesh<br><span class="accent-text">to the heart of Congo.</span></h2>
+    <p class="large-copy">I'm Mohammed Yeasin Khondaker, also known as Sagor. I'm originally from Feni, Bangladesh, and currently based in Kinshasa, Democratic Republic of the Congo.</p>
+    <p>I began my career in sales and marketing at Ruhee Pharma in 2019 and advanced to shop manager in 2023. I oversee daily shop operations, lead teams, support business growth and manage inventory, purchasing and finances.</p>
+    <dl class="facts"><div><dt>Hometown</dt><dd>Feni, Bangladesh</dd></div><div><dt>Current base</dt><dd>Kinshasa, DR Congo</dd></div><div><dt>Industry</dt><dd>Pharmaceuticals</dd></div><div><dt>Nationality</dt><dd>Bangladeshi</dd></div><div><dt>Current role</dt><dd>Shop Manager</dd></div></dl>
+  </div></div>
 </section>
-<section id="career" class="section career-section">
+<section id="career" class="section alternate">
   <div class="wrap">
-    <div class="section-heading"><p class="section-label" data-i18n="career_education">Career &amp; Education</p><h2 data-i18n="journey">My professional journey.</h2></div>
-    <div class="career-grid">
-      <article class="journey-card cv-card">
-        <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#briefcase"/></svg></div>
-        <div class="career-detail">
-          <p class="card-type" data-i18n="work_exp">Work experience</p>
-          <div class="cv-timeline">
-            <div class="cv-entry">
-              <h3 data-i18n="shop_manager">Shop Manager</h3>
-              <p class="position" data-i18n="employer_location">Ruhee Pharma · Kinshasa</p>
-              <p class="date-line"><span class="live-dot" aria-hidden="true"></span><span data-i18n="manager_dates">2023 – Present</span></p>
-              <ul class="duty-list"><li data-i18n="manager_duty1">Lead the team and manage daily shop operations.</li><li data-i18n="manager_duty2">Oversee inventory, purchasing and finances.</li><li data-i18n="manager_duty3">Monitor sales and manage customer relationships.</li></ul>
-            </div>
-            <div class="cv-entry">
-              <h3 data-i18n="sales">Sales &amp; Marketing</h3>
-              <p class="position" data-i18n="employer_location">Ruhee Pharma · Kinshasa</p>
-              <p class="date-line" data-i18n="sales_dates">2019 – 2023</p>
-              <ul class="duty-list"><li data-i18n="sales_duty1">Promoted pharmaceutical products and supported sales.</li><li data-i18n="sales_duty2">Attracted new customers and developed business opportunities.</li><li data-i18n="sales_duty3">Expanded market coverage and maintained client relationships.</li></ul>
-            </div>
-          </div>
-        </div>
-      </article>
-      <article class="journey-card cv-card">
-        <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#graduation"/></svg></div>
-        <div class="career-detail">
-          <p class="card-type" data-i18n="education">Education</p>
-          <div class="cv-timeline">
-            <div class="cv-entry">
-              <h3 data-i18n="bbs">Bachelor of Business Studies</h3>
-              <p class="date-line" data-i18n="bbs_dates">BBS · Degree Pass · 2019</p>
-              <p class="position" data-i18n="college">Chhagalnaiya Government College</p>
-              <p class="institution" data-i18n="national_university">National University, Bangladesh</p>
-            </div>
-            <div class="cv-entry">
-              <h3 data-i18n="hsc">Higher Secondary Certificate</h3>
-              <p class="date-line" data-i18n="hsc_dates">HSC · 2015</p>
-              <p class="institution" data-i18n="hsc_college">Al-Haj Abdul Hoque Chowdhury Degree College</p>
-            </div>
-            <div class="cv-entry">
-              <h3 data-i18n="ssc">Secondary School Certificate</h3>
-              <p class="date-line" data-i18n="ssc_dates">SSC · 2013</p>
-              <p class="institution" data-i18n="ssc_school">Bokshi Shah High School</p>
-            </div>
-          </div>
-        </div>
-      </article>
+    <div class="section-heading"><p class="section-label">Work experience</p><h2>My professional journey.</h2></div>
+    <div class="timeline"><article class="cv-entry surface"><div class="entry-icon"><svg class="icon" aria-hidden="true"><use href="#briefcase"/></svg></div><div class="entry-content">
+              <h3>Shop Manager</h3>
+              <p class="position">Ruhee Pharma · Kinshasa</p>
+              <p class="date-line"><span class="live-dot" aria-hidden="true"></span><span>2023 – Present</span></p>
+              <ul class="duty-list"><li>Lead the team and manage daily shop operations.</li><li>Oversee inventory, purchasing and finances.</li><li>Monitor sales and manage customer relationships.</li></ul>
+            </div></article><article class="cv-entry surface"><div class="entry-icon"><svg class="icon" aria-hidden="true"><use href="#briefcase"/></svg></div><div class="entry-content">
+              <h3>Sales &amp; Marketing</h3>
+              <p class="position">Ruhee Pharma · Kinshasa</p>
+              <p class="date-line">2019 – 2023</p>
+              <ul class="duty-list"><li>Promoted pharmaceutical products and supported sales.</li><li>Attracted new customers and developed business opportunities.</li><li>Expanded market coverage and maintained client relationships.</li></ul>
+            </div></article></div>
+  </div>
+</section>
+<section id="education" class="section">
+  <div class="wrap">
+    <div class="section-heading"><h2>Education.</h2></div>
+    <div class="timeline"><article class="cv-entry surface"><div class="entry-icon"><svg class="icon" aria-hidden="true"><use href="#graduation"/></svg></div><div class="entry-content">
+              <h3>Bachelor of Business Studies</h3>
+              <p class="date-line">BBS · Degree Pass · 2019</p>
+              <p class="position">Chhagalnaiya Government College</p>
+              <p class="institution">National University, Bangladesh</p>
+            </div></article><article class="cv-entry surface"><div class="entry-icon"><svg class="icon" aria-hidden="true"><use href="#graduation"/></svg></div><div class="entry-content">
+              <h3>Higher Secondary Certificate</h3>
+              <p class="date-line">HSC · 2015</p>
+              <p class="institution">Al-Haj Abdul Hoque Chowdhury Degree College</p>
+            </div></article><article class="cv-entry surface"><div class="entry-icon"><svg class="icon" aria-hidden="true"><use href="#graduation"/></svg></div><div class="entry-content">
+              <h3>Secondary School Certificate</h3>
+              <p class="date-line">SSC · 2013</p>
+              <p class="institution">Bokshi Shah High School</p>
+            </div></article></div>
+  </div>
+</section>
+<section id="skills" class="section alternate">
+  <div class="wrap">
+    <div class="section-heading"><h2>Professional skills.</h2></div>
+    <ul class="cv-skill-list"><li>Pharmacy Express</li><li>MS Office</li><li>Inventory management</li><li>Accounting</li><li>POS systems</li><li>AI tools</li><li>Team leadership</li><li>Business development</li><li>Sales &amp; marketing</li></ul>
+    <div class="subsection">
+      <h3>Languages</h3>
+      <ul class="language-list cv-languages"><li><strong>Bengali</strong><span>Native</span></li><li><strong>English</strong><span>Conversational</span></li><li><strong>Hindi</strong><span>Fluent</span></li><li><strong>Lingala</strong><span>Fluent</span></li><li><strong>French</strong><span>Basic comprehension</span></li></ul>
     </div>
-    <article class="language-panel cv-panel" id="skills">
-      <div><h3 data-i18n="skills">Professional skills</h3></div>
-      <ul class="cv-skill-list"><li data-i18n="skill_pharmacy">Pharmacy Express</li><li data-i18n="skill_ms">MS Office</li><li data-i18n="skill_inventory">Inventory management</li><li data-i18n="skill_accounting">Accounting</li><li data-i18n="skill_pos">POS systems</li><li data-i18n="skill_ai">AI tools</li><li data-i18n="skill_leadership">Team leadership</li><li data-i18n="skill_business">Business development</li><li data-i18n="skill_sales">Sales &amp; marketing</li></ul>
-    </article>
-    <article class="language-panel cv-panel">
-      <div><p class="card-type"><svg class="icon" aria-hidden="true"><use href="#globe"/></svg> <span data-i18n="languages">Languages</span></p><h3 data-i18n="communication">Communication across cultures.</h3></div>
-      <ul class="language-list cv-languages"><li><strong data-i18n="language_bengali">Bengali</strong><span data-i18n="level_native">Native</span></li><li><strong data-i18n="language_english">English</strong><span data-i18n="level_conversational">Conversational</span></li><li><strong data-i18n="language_hindi">Hindi</strong><span data-i18n="level_fluent">Fluent</span></li><li><strong data-i18n="language_lingala">Lingala</strong><span data-i18n="level_fluent">Fluent</span></li><li><strong data-i18n="language_french">French</strong><span data-i18n="level_basic">Basic comprehension</span></li></ul>
-    </article>
-    <article class="language-panel cv-panel">
-      <div><h3 data-i18n="hobbies">Hobbies &amp; interests</h3></div>
-      <ul class="cv-skill-list interests-list"><li data-i18n="cricket">Cricket</li><li data-i18n="traveling">Traveling</li><li data-i18n="photography">Photography</li></ul>
-    </article>
+    <div class="subsection">
+      <h3>Hobbies &amp; interests</h3>
+      <ul class="cv-skill-list interests-list"><li>Cricket</li><li>Traveling</li><li>Photography</li></ul>
+    </div>
   </div>
 </section>
-<section id="gallery" class="section wrap gallery-section">
-  <div class="gallery-head"><div><p class="section-label" data-i18n="gallery_label">Personal gallery</p><h2 data-i18n="life_focus">Life in focus.</h2></div><p><svg class="icon"><use href="#camera"/></svg> <span data-i18n="photo_passion">Photography is a personal passion.</span><br><span data-i18n="timeless">Moments made timeless.</span></p></div>
+<section id="gallery" class="section gallery-section"><div class="wrap">
+  <div class="gallery-head"><div><p class="section-label">Personal gallery</p><h2>Life in focus.</h2></div><p><svg class="icon"><use href="#camera"/></svg> <span>Photography is a personal passion.</span><br><span>Moments made timeless.</span></p></div>
   <div class="gallery-grid">
-    <button class="gallery-image" data-image="assets/lounge.webp" data-caption="Yeasin — a relaxed evening portrait" data-i18n-data-caption="evening_caption" aria-label="View relaxed evening portrait" data-i18n-aria-label="evening_aria"><img src="assets/lounge.webp" alt="Yeasin smiling while seated in a lounge" data-i18n-alt="evening_alt" width="1153" height="1536" loading="lazy"><span><span data-i18n="evening">Evening portrait</span> <span class="zoom" aria-hidden="true">+</span></span></button>
-    <button class="gallery-image" data-image="assets/outdoor.webp" data-caption="Yeasin — outdoor portrait" data-i18n-data-caption="outdoor_caption" aria-label="View outdoor portrait" data-i18n-aria-label="outdoor_aria"><img src="assets/outdoor.webp" alt="Yeasin in a navy shirt outdoors" data-i18n-alt="outdoor_alt" width="865" height="1536" loading="lazy"><span><span data-i18n="outdoor">Outdoor portrait</span> <span class="zoom" aria-hidden="true">+</span></span></button>
-    <button class="gallery-image" data-image="assets/portrait.webp" data-caption="Yeasin — seated portrait" data-i18n-data-caption="seated_caption" aria-label="View seated portrait" data-i18n-aria-label="seated_aria"><img src="assets/portrait.webp" alt="Yeasin seated against a warm interior" data-i18n-alt="seated_alt" width="1332" height="1536" loading="lazy"><span><span data-i18n="seated">Seated portrait</span> <span class="zoom" aria-hidden="true">+</span></span></button>
-  </div>
+    <button class="gallery-image" data-image="assets/lounge.webp" data-caption="Yeasin — a relaxed evening portrait" aria-label="View relaxed evening portrait"><img src="assets/lounge.webp" alt="Yeasin smiling while seated in a lounge" width="1153" height="1536" loading="lazy"><span><span>Evening portrait</span> <span class="zoom" aria-hidden="true">+</span></span></button>
+    <button class="gallery-image" data-image="assets/outdoor.webp" data-caption="Yeasin — outdoor portrait" aria-label="View outdoor portrait"><img src="assets/outdoor.webp" alt="Yeasin in a navy shirt outdoors" width="865" height="1536" loading="lazy"><span><span>Outdoor portrait</span> <span class="zoom" aria-hidden="true">+</span></span></button>
+    <button class="gallery-image" data-image="assets/portrait.webp" data-caption="Yeasin — seated portrait" aria-label="View seated portrait"><img src="assets/portrait.webp" alt="Yeasin seated against a warm interior" width="1332" height="1536" loading="lazy"><span><span>Seated portrait</span> <span class="zoom" aria-hidden="true">+</span></span></button>
+  </div></div>
 </section>
-<section id="contact" class="contact-section">
-  <div class="wrap contact-grid">
-    <div><p class="section-label" data-i18n="contact">Contact</p><h2 data-i18n="connect">Let's connect.</h2><p data-i18n="reach_out">Reach out for professional enquiries, networking or simply to say hello.</p></div>
+<section id="contact" class="section contact-section alternate">
+  <div class="wrap">
+    <div class="section-heading"><p class="section-label">Contact</p><h2>Let's connect.</h2><p>Reach out for professional enquiries, networking or simply to say hello.</p></div>
     <div class="contact-links">
-      <a class="contact-link" href="mailto:myksagor49@gmail.com"><span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg></span><span><small data-i18n="email">Email</small><strong>myksagor49@gmail.com</strong></span></a>
-      <a class="contact-link" href="tel:+243902845534"><span class="contact-icon"><svg class="icon"><use href="#phone"/></svg></span><span><small data-i18n="phone">Phone</small><strong>+243 902 845 534</strong></span></a>
-      <a class="contact-link whatsapp-link" href="https://wa.me/243902845534" target="_blank" rel="noopener noreferrer"><span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#whatsapp"/></svg></span><span><small>WhatsApp</small><strong data-i18n="whatsapp_message">Message on WhatsApp</strong></span></a>
+      <a class="contact-link" href="mailto:myksagor49@gmail.com"><span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg></span><span><small>Email</small><strong>myksagor49@gmail.com</strong></span></a>
+      <a class="contact-link" href="tel:+243902845534"><span class="contact-icon"><svg class="icon"><use href="#phone"/></svg></span><span><small>Phone</small><strong>+243 902 845 534</strong></span></a>
+      <a class="contact-link whatsapp-link" href="https://wa.me/243902845534" target="_blank" rel="noopener noreferrer"><span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#whatsapp"/></svg></span><span><small>WhatsApp</small><strong>Message on WhatsApp</strong></span></a>
       <a class="contact-link" href="https://www.facebook.com/share/1AczmeeGes/" target="_blank" rel="noopener noreferrer"><span class="contact-icon"><svg class="icon"><use href="#facebook"/></svg></span><span><small>Facebook</small><strong>Sagor Khan</strong></span></a>
       <a class="contact-link" href="https://www.instagram.com/sagorkhan_official?gwpx=bmt1OTQwZ2FucHZi" target="_blank" rel="noopener noreferrer"><span class="contact-icon"><svg class="icon"><use href="#instagram"/></svg></span><span><small>Instagram</small><strong>@sagorkhan_official</strong></span></a>
     </div>
   </div>
 </section>
 </main>
-<footer class="footer"><div class="wrap"><span class="footer-copyright">© <span id="year">2026</span> <span data-i18n="full_name">Mohammed Yeasin Khondaker</span>.</span><span class="developer-credit"><span data-i18n="developer_label">Developer:</span> <strong data-i18n="developer_name">Emran Khondakar</strong></span><a class="footer-back" href="#home" data-i18n="back_top">Back to top</a></div></footer>
-<dialog id="lightbox" aria-label="Gallery image" data-i18n-aria-label="gallery_dialog"><button id="close-lightbox" aria-label="Close image" data-i18n-aria-label="close_image" type="button">×</button><img id="lightbox-img" alt=""><p id="lightbox-caption"></p></dialog>
-<script src="translations.js?v=2"></script>
-<script src="script.js?v=2"></script>
+<footer class="footer"><div class="wrap"><span class="footer-copyright">© <span id="year">2026</span> <span>Mohammed Yeasin Khondaker</span>.</span><span class="developer-credit"><span>Developer:</span> <strong>Emran Khondakar</strong></span><a class="footer-back" href="#home">Back to top</a></div></footer>
+<dialog id="lightbox" aria-label="Gallery image"><button id="close-lightbox" aria-label="Close image" type="button">×</button><img id="lightbox-img" alt=""><p id="lightbox-caption"></p></dialog>
+<script src="script.js?v=3"></script>
 </body>
 </html>
 
